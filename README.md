@@ -67,6 +67,9 @@ Round 1 - guessed in 5 attempts
 ## Concepts Used
 
 `Scanner`, `Random`, `while` loops, `if / else if / else`, `switch`, `ArrayList`, `try / catch`
+## Screenshots
+![Screenshot](screenshot1.png)
+![Screenshot](screenshot2.png)
 
 ## Author
 
