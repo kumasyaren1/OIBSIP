@@ -70,6 +70,8 @@ Round 1 - guessed in 5 attempts
 ## Screenshots
 ![Screenshot](screenshot1.png)
 ![Screenshot](screenshot2.png)
+![Screenshot](screenshot3.png)
+![Screenshot](screenshot4.png)
 
 ## Author
 
